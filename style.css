@@ -1,0 +1,13 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+p {
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    background: linear-gradient(90deg, #ff4b1f, #260d94);
+    background-clip: text;
+    color: transparent;
+}
